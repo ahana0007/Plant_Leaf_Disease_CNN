@@ -1,0 +1,7 @@
+kaggle.json
+*.zip
+dataset/
+data/
+plant_download/
+__pycache__/
+.ipynb_checkpoints/
